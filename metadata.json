@@ -1,0 +1,8 @@
+{
+  "name": "SPE SU SC - BD Hub",
+  "description": "Ecosystem and business development hub for the SPE Suez University Student Chapter. Features profile verification, campaign managers, custom AI consultations, and an adaptive negotiation pitch simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
